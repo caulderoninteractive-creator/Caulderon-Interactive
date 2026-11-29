@@ -1,5 +1,5 @@
 {
-  "checked_at": "2026-11-28T16:00:29.776467+05:30",
+  "checked_at": "2026-11-29T15:57:59.072909+05:30",
   "leads": [
     {
       "source": "Bihar PSC",
@@ -296,10 +296,6 @@
     {
       "source": "IBPS",
       "url": "https://www.ibps.in/wp-content/uploads/Advertisement-for-Server-Administrator-Programming-Assistant-and-Assistant-Oct._Nov.-2026.pdf"
-    },
-    {
-      "source": "IBPS",
-      "url": "https://www.ibps.in/wp-content/uploads/Detailed-Notification_CRP-PO-XVI_Final_V1_30.06.2026.pdf"
     },
     {
       "source": "IBPS",
@@ -740,62 +736,6 @@
     {
       "source": "TNPSC",
       "url": "https://www.tnpsc.gov.in/static_pdf/halfyearly/hy_identicert1.pdf"
-    },
-    {
-      "source": "UPPSC",
-      "url": "https://uppsc.up.nic.in/CMS\\Recruitment\\EO.pdf"
-    },
-    {
-      "source": "UPPSC",
-      "url": "https://uppsc.up.nic.in/CMS\\Recruitment\\IO.pdf"
-    },
-    {
-      "source": "UPPSC",
-      "url": "https://uppsc.up.nic.in/CMS\\Recruitment\\SI.pdf"
-    },
-    {
-      "source": "UPPSC",
-      "url": "https://uppsc.up.nic.in/CandidatePages/Advertismentwise_DownloadDocument.aspx?inptprmtr=ac"
-    },
-    {
-      "source": "UPPSC",
-      "url": "https://uppsc.up.nic.in/CandidatePages/Advertismentwise_DownloadDocument.aspx?inptprmtr=dc"
-    },
-    {
-      "source": "UPPSC",
-      "url": "https://uppsc.up.nic.in/CandidatePages/IntLtr/Interview_DetailsShowByAdvertisement_New.aspx"
-    },
-    {
-      "source": "UPPSC",
-      "url": "https://uppsc.up.nic.in/FooterPages/Notice"
-    },
-    {
-      "source": "UPPSC",
-      "url": "https://uppsc.up.nic.in/OuterPages/DisplayOnlineNotice.aspx?ID=1"
-    },
-    {
-      "source": "UPPSC",
-      "url": "https://uppsc.up.nic.in/OuterPages/DisplayOnlineNotice.aspx?ID=2"
-    },
-    {
-      "source": "UPPSC",
-      "url": "https://uppsc.up.nic.in/PublicPages/Recruitment_Details.aspx?ID=EI"
-    },
-    {
-      "source": "UPPSC",
-      "url": "https://uppsc.up.nic.in/PublicPages/Recruitment_Details.aspx?ID=EIM"
-    },
-    {
-      "source": "UPPSC",
-      "url": "https://uppsc.up.nic.in/PublicPages/Recruitment_Details.aspx?ID=EO"
-    },
-    {
-      "source": "UPPSC",
-      "url": "https://uppsc.up.nic.in/PublicPages/Recruitment_Details.aspx?ID=IO"
-    },
-    {
-      "source": "UPPSC",
-      "url": "https://uppsc.up.nic.in/PublicPages/Recruitment_Details.aspx?ID=SI"
     }
   ],
   "failures": [
@@ -803,6 +743,11 @@
       "source": "UPSC",
       "page": "https://upsc.gov.in/recruitment/recruitment-advertisements",
       "error": "HTTP Error 403: Forbidden"
+    },
+    {
+      "source": "IBPS",
+      "page": "https://www.ibps.in/index.php/recruitment",
+      "error": "<urlopen error [SSL: UNEXPECTED_MESSAGE] unexpected message (_ssl.c:1011)>"
     },
     {
       "source": "DRDO",
@@ -833,6 +778,11 @@
       "source": "RRB Chandigarh",
       "page": "https://www.rrbcdg.gov.in/",
       "error": "<urlopen error timed out>"
+    },
+    {
+      "source": "UPPSC",
+      "page": "https://uppsc.up.nic.in/",
+      "error": "<urlopen error [SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: certificate has expired (_ssl.c:1011)>"
     }
   ]
 }
