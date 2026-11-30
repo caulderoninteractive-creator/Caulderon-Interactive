@@ -1,5 +1,5 @@
 {
-  "checked_at": "2026-11-29T15:57:59.072909+05:30",
+  "checked_at": "2026-11-30T17:10:14.706793+05:30",
   "leads": [
     {
       "source": "Bihar PSC",
@@ -276,30 +276,6 @@
     {
       "source": "DSSSB",
       "url": "https://dsssb.delhi.gov.in/vacancies?page=2"
-    },
-    {
-      "source": "IBPS",
-      "url": "https://www.ibps.in/index.php/careers"
-    },
-    {
-      "source": "IBPS",
-      "url": "https://www.ibps.in/index.php/careers/"
-    },
-    {
-      "source": "IBPS",
-      "url": "https://www.ibps.in/index.php/recruitment"
-    },
-    {
-      "source": "IBPS",
-      "url": "https://www.ibps.in/index.php/recruitment/"
-    },
-    {
-      "source": "IBPS",
-      "url": "https://www.ibps.in/wp-content/uploads/Advertisement-for-Server-Administrator-Programming-Assistant-and-Assistant-Oct._Nov.-2026.pdf"
-    },
-    {
-      "source": "IBPS",
-      "url": "https://www.ibps.in/wp-content/uploads/NOTICE-FOR-PERSONALITY-TEST_CRP-PO-XVI.pdf"
     },
     {
       "source": "ICMR",
@@ -607,6 +583,18 @@
     },
     {
       "source": "ICMR",
+      "url": "https://www.icmr.gov.in/icmrobject/uploads/Recruitment/1796023756_1795148359_applicationform_english.docx"
+    },
+    {
+      "source": "ICMR",
+      "url": "https://www.icmr.gov.in/icmrobject/uploads/Recruitment/1796024305_corrigendum_signed_last_date_extension.pdf"
+    },
+    {
+      "source": "ICMR",
+      "url": "https://www.icmr.gov.in/icmrobject/uploads/Recruitment/1796037651_advertisement_consultantmipppunit_30nov2026emailupdate_v3.pdf"
+    },
+    {
+      "source": "ICMR",
       "url": "https://www.icmr.gov.in/icmrobject/uploads/WhatsNew/1753860443_saransh20metabrochure.pdf"
     },
     {
@@ -746,7 +734,7 @@
     },
     {
       "source": "IBPS",
-      "page": "https://www.ibps.in/index.php/recruitment",
+      "page": "https://www.ibps.in/",
       "error": "<urlopen error [SSL: UNEXPECTED_MESSAGE] unexpected message (_ssl.c:1011)>"
     },
     {
