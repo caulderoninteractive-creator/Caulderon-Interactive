@@ -1,5 +1,5 @@
 {
-  "checked_at": "2026-11-30T17:10:14.706793+05:30",
+  "checked_at": "2026-12-02T00:52:38.702678+05:30",
   "leads": [
     {
       "source": "Bihar PSC",
@@ -107,6 +107,10 @@
     },
     {
       "source": "DSSSB",
+      "url": "https://dsssb.delhi.gov.in/sites/default/files/DSSSB/circulars-orders/corrigendum_0_1.pdf"
+    },
+    {
+      "source": "DSSSB",
       "url": "https://dsssb.delhi.gov.in/sites/default/files/DSSSB/circulars-orders/corrigendum_18_26.pdf"
     },
     {
@@ -176,10 +180,6 @@
     {
       "source": "DSSSB",
       "url": "https://dsssb.delhi.gov.in/sites/default/files/DSSSB/circulars-orders/final_advt_06_2026_j_e_electrical_mts_1.pdf"
-    },
-    {
-      "source": "DSSSB",
-      "url": "https://dsssb.delhi.gov.in/sites/default/files/DSSSB/circulars-orders/img20260217_11385313.pdf"
     },
     {
       "source": "DSSSB",
@@ -278,6 +278,22 @@
       "url": "https://dsssb.delhi.gov.in/vacancies?page=2"
     },
     {
+      "source": "IBPS",
+      "url": "https://www.ibps.in/index.php/careers"
+    },
+    {
+      "source": "IBPS",
+      "url": "https://www.ibps.in/index.php/careers/"
+    },
+    {
+      "source": "IBPS",
+      "url": "https://www.ibps.in/index.php/recruitment"
+    },
+    {
+      "source": "IBPS",
+      "url": "https://www.ibps.in/index.php/recruitment/"
+    },
+    {
       "source": "ICMR",
       "url": "https://www.icmr.gov.in/employment-opportunities"
     },
@@ -307,10 +323,6 @@
     },
     {
       "source": "ICMR",
-      "url": "https://www.icmr.gov.in/icmrobject/uploads/Call/1790596857_calln_rdhr.pdf"
-    },
-    {
-      "source": "ICMR",
       "url": "https://www.icmr.gov.in/icmrobject/uploads/Circular/1792755237_recruitmentofassistantdirectorgeneraladmin-hindipdf.pdf"
     },
     {
@@ -320,18 +332,6 @@
     {
       "source": "ICMR",
       "url": "https://www.icmr.gov.in/icmrobject/uploads/Documents/1729074329_instructionsforpdfdownloading.pdf"
-    },
-    {
-      "source": "ICMR",
-      "url": "https://www.icmr.gov.in/icmrobject/uploads/Events/1794455805_srma_workshopflyer_f.pdf"
-    },
-    {
-      "source": "ICMR",
-      "url": "https://www.icmr.gov.in/icmrobject/uploads/Recruitment/1790076083_dristienglishadvt.pdf"
-    },
-    {
-      "source": "ICMR",
-      "url": "https://www.icmr.gov.in/icmrobject/uploads/Recruitment/1790076088_dristihindiadvt.pdf"
     },
     {
       "source": "ICMR",
@@ -595,6 +595,26 @@
     },
     {
       "source": "ICMR",
+      "url": "https://www.icmr.gov.in/icmrobject/uploads/Recruitment/1796039081_advertisementforconsultantsmi-ppp-hindiversionpdf.pdf"
+    },
+    {
+      "source": "ICMR",
+      "url": "https://www.icmr.gov.in/icmrobject/uploads/Recruitment/1796039105_22advertisementforjuniorconsultantmedical_english.pdf"
+    },
+    {
+      "source": "ICMR",
+      "url": "https://www.icmr.gov.in/icmrobject/uploads/Recruitment/1796039113_1advertisementforjrconsultantmedical_hindi.pdf"
+    },
+    {
+      "source": "ICMR",
+      "url": "https://www.icmr.gov.in/icmrobject/uploads/Recruitment/1796104018_advertisementforypiandypii.pdf"
+    },
+    {
+      "source": "ICMR",
+      "url": "https://www.icmr.gov.in/icmrobject/uploads/Recruitment/1796108789_corrigendum_hindi_directorpost.pdf"
+    },
+    {
+      "source": "ICMR",
       "url": "https://www.icmr.gov.in/icmrobject/uploads/WhatsNew/1753860443_saransh20metabrochure.pdf"
     },
     {
@@ -607,11 +627,19 @@
     },
     {
       "source": "ICMR",
+      "url": "https://www.icmr.gov.in/icmrobject/uploads/books/1796120766_icmrcompendium2026_final_digitalcopy.pdf "
+    },
+    {
+      "source": "ICMR",
       "url": "https://www.icmr.gov.in/reset_search/employment-opportunities"
     },
     {
       "source": "India Post",
       "url": "https://www.indiapost.gov.in/documents/CABE_Accessibility_Conformance_Certificate.pdf"
+    },
+    {
+      "source": "India Post",
+      "url": "https://www.indiapost.gov.in/documents/Indiapost%20Website%20Security%20Certificate.pdf"
     },
     {
       "source": "India Post",
@@ -724,6 +752,62 @@
     {
       "source": "TNPSC",
       "url": "https://www.tnpsc.gov.in/static_pdf/halfyearly/hy_identicert1.pdf"
+    },
+    {
+      "source": "UPPSC",
+      "url": "https://uppsc.up.nic.in/CMS\\Recruitment\\EO.pdf"
+    },
+    {
+      "source": "UPPSC",
+      "url": "https://uppsc.up.nic.in/CMS\\Recruitment\\IO.pdf"
+    },
+    {
+      "source": "UPPSC",
+      "url": "https://uppsc.up.nic.in/CMS\\Recruitment\\SI.pdf"
+    },
+    {
+      "source": "UPPSC",
+      "url": "https://uppsc.up.nic.in/CandidatePages/Advertismentwise_DownloadDocument.aspx?inptprmtr=ac"
+    },
+    {
+      "source": "UPPSC",
+      "url": "https://uppsc.up.nic.in/CandidatePages/Advertismentwise_DownloadDocument.aspx?inptprmtr=dc"
+    },
+    {
+      "source": "UPPSC",
+      "url": "https://uppsc.up.nic.in/CandidatePages/IntLtr/Interview_DetailsShowByAdvertisement_New.aspx"
+    },
+    {
+      "source": "UPPSC",
+      "url": "https://uppsc.up.nic.in/FooterPages/Notice"
+    },
+    {
+      "source": "UPPSC",
+      "url": "https://uppsc.up.nic.in/OuterPages/DisplayOnlineNotice.aspx?ID=1"
+    },
+    {
+      "source": "UPPSC",
+      "url": "https://uppsc.up.nic.in/OuterPages/DisplayOnlineNotice.aspx?ID=2"
+    },
+    {
+      "source": "UPPSC",
+      "url": "https://uppsc.up.nic.in/PublicPages/Recruitment_Details.aspx?ID=EI"
+    },
+    {
+      "source": "UPPSC",
+      "url": "https://uppsc.up.nic.in/PublicPages/Recruitment_Details.aspx?ID=EIM"
+    },
+    {
+      "source": "UPPSC",
+      "url": "https://uppsc.up.nic.in/PublicPages/Recruitment_Details.aspx?ID=EO"
+    },
+    {
+      "source": "UPPSC",
+      "url": "https://uppsc.up.nic.in/PublicPages/Recruitment_Details.aspx?ID=IO"
+    },
+    {
+      "source": "UPPSC",
+      "url": "https://uppsc.up.nic.in/PublicPages/Recruitment_Details.aspx?ID=SI"
     }
   ],
   "failures": [
@@ -734,7 +818,12 @@
     },
     {
       "source": "IBPS",
-      "page": "https://www.ibps.in/",
+      "page": "https://www.ibps.in/index.php/careers/",
+      "error": "<urlopen error [SSL: UNEXPECTED_MESSAGE] unexpected message (_ssl.c:1011)>"
+    },
+    {
+      "source": "IBPS",
+      "page": "https://www.ibps.in/index.php/recruitment",
       "error": "<urlopen error [SSL: UNEXPECTED_MESSAGE] unexpected message (_ssl.c:1011)>"
     },
     {
@@ -763,14 +852,14 @@
       "error": "source redirected off its official host"
     },
     {
+      "source": "ICMR",
+      "page": "https://www.icmr.gov.in/icmrobject/uploads/books/1796120766_icmrcompendium2026_final_digitalcopy.pdf ",
+      "error": "page exceeds size limit"
+    },
+    {
       "source": "RRB Chandigarh",
       "page": "https://www.rrbcdg.gov.in/",
       "error": "<urlopen error timed out>"
-    },
-    {
-      "source": "UPPSC",
-      "page": "https://uppsc.up.nic.in/",
-      "error": "<urlopen error [SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: certificate has expired (_ssl.c:1011)>"
     }
   ]
 }
