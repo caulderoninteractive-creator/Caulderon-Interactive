@@ -1,5 +1,5 @@
 {
-  "checked_at": "2026-12-02T00:52:38.702678+05:30",
+  "checked_at": "2026-12-03T06:03:05.553853+05:30",
   "leads": [
     {
       "source": "Bihar PSC",
@@ -615,6 +615,10 @@
     },
     {
       "source": "ICMR",
+      "url": "https://www.icmr.gov.in/icmrobject/uploads/Recruitment/1796207661_advertisement_sc-c_champ_idrone.pdf"
+    },
+    {
+      "source": "ICMR",
       "url": "https://www.icmr.gov.in/icmrobject/uploads/WhatsNew/1753860443_saransh20metabrochure.pdf"
     },
     {
@@ -819,11 +823,6 @@
     {
       "source": "IBPS",
       "page": "https://www.ibps.in/index.php/careers/",
-      "error": "<urlopen error [SSL: UNEXPECTED_MESSAGE] unexpected message (_ssl.c:1011)>"
-    },
-    {
-      "source": "IBPS",
-      "page": "https://www.ibps.in/index.php/recruitment",
       "error": "<urlopen error [SSL: UNEXPECTED_MESSAGE] unexpected message (_ssl.c:1011)>"
     },
     {
