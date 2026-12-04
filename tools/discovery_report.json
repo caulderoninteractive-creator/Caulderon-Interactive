@@ -1,5 +1,5 @@
 {
-  "checked_at": "2026-12-03T06:03:05.553853+05:30",
+  "checked_at": "2026-12-04T08:44:55.841209+05:30",
   "leads": [
     {
       "source": "Bihar PSC",
@@ -276,22 +276,6 @@
     {
       "source": "DSSSB",
       "url": "https://dsssb.delhi.gov.in/vacancies?page=2"
-    },
-    {
-      "source": "IBPS",
-      "url": "https://www.ibps.in/index.php/careers"
-    },
-    {
-      "source": "IBPS",
-      "url": "https://www.ibps.in/index.php/careers/"
-    },
-    {
-      "source": "IBPS",
-      "url": "https://www.ibps.in/index.php/recruitment"
-    },
-    {
-      "source": "IBPS",
-      "url": "https://www.ibps.in/index.php/recruitment/"
     },
     {
       "source": "ICMR",
@@ -619,6 +603,14 @@
     },
     {
       "source": "ICMR",
+      "url": "https://www.icmr.gov.in/icmrobject/uploads/Recruitment/1796293426_youngprofessionaliiadmininicmrchamp-hindi.pdf"
+    },
+    {
+      "source": "ICMR",
+      "url": "https://www.icmr.gov.in/icmrobject/uploads/Recruitment/1796295685_advertisementforconsultantsmi-ppp-hindiversionpdf1.pdf"
+    },
+    {
+      "source": "ICMR",
       "url": "https://www.icmr.gov.in/icmrobject/uploads/WhatsNew/1753860443_saransh20metabrochure.pdf"
     },
     {
@@ -822,7 +814,7 @@
     },
     {
       "source": "IBPS",
-      "page": "https://www.ibps.in/index.php/careers/",
+      "page": "https://www.ibps.in/",
       "error": "<urlopen error [SSL: UNEXPECTED_MESSAGE] unexpected message (_ssl.c:1011)>"
     },
     {
