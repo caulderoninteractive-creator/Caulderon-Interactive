@@ -1,5 +1,5 @@
 {
-  "checked_at": "2026-12-09T20:26:20.705038+05:30",
+  "checked_at": "2026-12-10T22:25:00.179621+05:30",
   "leads": [
     {
       "source": "Bihar PSC",
@@ -823,6 +823,16 @@
       "source": "UPSC",
       "page": "https://upsc.gov.in/recruitment/recruitment-advertisements",
       "error": "HTTP Error 403: Forbidden"
+    },
+    {
+      "source": "IBPS",
+      "page": "https://www.ibps.in/index.php/careers/",
+      "error": "<urlopen error [SSL: UNEXPECTED_MESSAGE] unexpected message (_ssl.c:1011)>"
+    },
+    {
+      "source": "IBPS",
+      "page": "https://www.ibps.in/index.php/recruitment",
+      "error": "<urlopen error [SSL: UNEXPECTED_MESSAGE] unexpected message (_ssl.c:1011)>"
     },
     {
       "source": "DRDO",
