@@ -1,5 +1,5 @@
 {
-  "checked_at": "2026-12-10T22:25:00.179621+05:30",
+  "checked_at": "2026-12-11T23:44:46.977966+05:30",
   "leads": [
     {
       "source": "Bihar PSC",
@@ -286,22 +286,6 @@
       "url": "https://dsssb.delhi.gov.in/vacancies?page=2"
     },
     {
-      "source": "IBPS",
-      "url": "https://www.ibps.in/index.php/careers"
-    },
-    {
-      "source": "IBPS",
-      "url": "https://www.ibps.in/index.php/careers/"
-    },
-    {
-      "source": "IBPS",
-      "url": "https://www.ibps.in/index.php/recruitment"
-    },
-    {
-      "source": "IBPS",
-      "url": "https://www.ibps.in/index.php/recruitment/"
-    },
-    {
       "source": "ICMR",
       "url": "https://www.icmr.gov.in/employment-opportunities"
     },
@@ -340,42 +324,6 @@
     {
       "source": "ICMR",
       "url": "https://www.icmr.gov.in/icmrobject/uploads/Documents/1729074329_instructionsforpdfdownloading.pdf"
-    },
-    {
-      "source": "ICMR",
-      "url": "https://www.icmr.gov.in/icmrobject/uploads/Recruitment/1790568714_ldce_recruitment_advertisement_english.pdf"
-    },
-    {
-      "source": "ICMR",
-      "url": "https://www.icmr.gov.in/icmrobject/uploads/Recruitment/1790568736_ldce_recruitment_advertisement_hindi.pdf"
-    },
-    {
-      "source": "ICMR",
-      "url": "https://www.icmr.gov.in/icmrobject/uploads/Recruitment/1790577324_icmr-yp-2.pdf"
-    },
-    {
-      "source": "ICMR",
-      "url": "https://www.icmr.gov.in/icmrobject/uploads/Recruitment/1790577339_1786441376_icmr_bio-data_application_formenglishhindi.docx"
-    },
-    {
-      "source": "ICMR",
-      "url": "https://www.icmr.gov.in/icmrobject/uploads/Recruitment/1790589975_advertisementfinal.pdf"
-    },
-    {
-      "source": "ICMR",
-      "url": "https://www.icmr.gov.in/icmrobject/uploads/Recruitment/1790589997_applicationform-tobeenclosedwithgoogleform.docx"
-    },
-    {
-      "source": "ICMR",
-      "url": "https://www.icmr.gov.in/icmrobject/uploads/Recruitment/1790590010_linktoapply.pdf"
-    },
-    {
-      "source": "ICMR",
-      "url": "https://www.icmr.gov.in/icmrobject/uploads/Recruitment/1790676942_ypapplicationform.pdf"
-    },
-    {
-      "source": "ICMR",
-      "url": "https://www.icmr.gov.in/icmrobject/uploads/Recruitment/1790676945_youngprofessional-ibasicsciences-hindipdf.pdf"
     },
     {
       "source": "ICMR",
@@ -826,12 +774,7 @@
     },
     {
       "source": "IBPS",
-      "page": "https://www.ibps.in/index.php/careers/",
-      "error": "<urlopen error [SSL: UNEXPECTED_MESSAGE] unexpected message (_ssl.c:1011)>"
-    },
-    {
-      "source": "IBPS",
-      "page": "https://www.ibps.in/index.php/recruitment",
+      "page": "https://www.ibps.in/",
       "error": "<urlopen error [SSL: UNEXPECTED_MESSAGE] unexpected message (_ssl.c:1011)>"
     },
     {
@@ -847,7 +790,7 @@
     {
       "source": "SBI",
       "page": "https://sbi.co.in/web/careers/current-openings",
-      "error": "HTTP Error 404: Not Found"
+      "error": "source redirected off its official host"
     },
     {
       "source": "ISRO",
