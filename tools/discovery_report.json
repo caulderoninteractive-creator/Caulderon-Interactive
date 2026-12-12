@@ -1,5 +1,5 @@
 {
-  "checked_at": "2026-12-11T23:44:46.977966+05:30",
+  "checked_at": "2026-12-12T22:27:00.297748+05:30",
   "leads": [
     {
       "source": "Bihar PSC",
@@ -284,6 +284,22 @@
     {
       "source": "DSSSB",
       "url": "https://dsssb.delhi.gov.in/vacancies?page=2"
+    },
+    {
+      "source": "IBPS",
+      "url": "https://www.ibps.in/index.php/careers"
+    },
+    {
+      "source": "IBPS",
+      "url": "https://www.ibps.in/index.php/careers/"
+    },
+    {
+      "source": "IBPS",
+      "url": "https://www.ibps.in/index.php/recruitment"
+    },
+    {
+      "source": "IBPS",
+      "url": "https://www.ibps.in/index.php/recruitment/"
     },
     {
       "source": "ICMR",
@@ -771,11 +787,6 @@
       "source": "UPSC",
       "page": "https://upsc.gov.in/recruitment/recruitment-advertisements",
       "error": "HTTP Error 403: Forbidden"
-    },
-    {
-      "source": "IBPS",
-      "page": "https://www.ibps.in/",
-      "error": "<urlopen error [SSL: UNEXPECTED_MESSAGE] unexpected message (_ssl.c:1011)>"
     },
     {
       "source": "DRDO",
