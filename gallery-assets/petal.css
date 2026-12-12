@@ -1,0 +1,40 @@
+.petal-hero{grid-template-columns:1fr 1fr;background:#17231d;min-height:480px}
+.petal-hero .hero-copy{padding-right:12px}
+.petal-hero h1{max-width:none;color:#fff8e9;letter-spacing:-.054em;font:400 clamp(3.25rem,6.9vw,6.35rem)/.96 Georgia,serif}
+.petal-hero h1 span{display:block;font-size:.54em;margin-top:12px;letter-spacing:-.035em}
+.petal-hero .hero-media{position:absolute;inset:0 0 0 auto;width:70%;z-index:0}
+.petal-hero .hero-media img{width:100%;height:100%;object-fit:cover;object-position:50% 24%}
+.petal-hero::after{content:"";position:absolute;z-index:1;inset:0;background:linear-gradient(90deg,#17231d 12%,#17231d 24%,#17231df5 36%,#17231b70 54%,transparent 76%);pointer-events:none}
+.petal-section{padding-top:46px}
+.petal-section .section-heading{margin-bottom:7px}
+.section-intro{max-width:66ch;color:var(--muted);margin-bottom:19px}
+.puzzles{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:16px}
+.puzzle{border:1px solid var(--line);border-radius:16px;background:var(--surface);overflow:hidden}
+.puzzle-art{display:grid;place-items:center;height:224px;background:radial-gradient(ellipse at center,#39483c,#192822 78%);border-bottom:1px solid var(--line);overflow:hidden}
+.puzzle-art img{height:100%;width:100%;min-height:0;object-fit:contain}
+.puzzle:first-child .puzzle-art{background:#113024}
+.puzzle-copy{padding:17px 19px 19px}
+.puzzle h3{font-size:1.23rem;letter-spacing:-.035em;margin-bottom:6px}
+.puzzle p,.garden-detail p{color:var(--muted);font-size:.96rem}
+.reward{display:flex;gap:15px;align-items:center;margin-top:16px;padding:14px 17px;background:#1b2521;border:1px solid #36443a;border-radius:14px;color:#dddeda}
+.reward img{width:58px;height:58px}
+.reward p{margin-top:3px;color:#c7d1c5;font-size:.92rem}
+.chapters{display:grid;grid-template-columns:repeat(5,minmax(0,1fr));gap:9px;margin-bottom:14px}
+.chapter{display:flex;flex-direction:column;text-align:left;gap:2px;min-height:56px;padding:9px 12px;color:var(--ink);border:1px solid var(--line);border-radius:10px;background:var(--surface);line-height:1.27}
+.chapter:hover,.chapter[aria-current="true"]{border-color:var(--accent)}
+.chapter[aria-current="true"]{background:#263427}
+.chapter span{font-size:.78rem;color:var(--accent);font-weight:800}
+.chapter strong{font-size:.89rem}
+.garden-focus{display:grid;grid-template-columns:1.57fr 1fr;border:1px solid #39483e;border-radius:17px;overflow:hidden;background:#1a2420}
+.garden-image{display:block;width:100%;aspect-ratio:3/2;object-fit:cover;height:100%}
+.garden-detail{align-self:center;padding:24px 27px}
+.garden-detail h3{font:400 clamp(1.6rem,3.3vw,2.6rem)/1.12 Georgia,serif;letter-spacing:-.03em;margin:9px 0 10px;color:#f9f3dd}
+.preview-note{font-size:.84rem;color:var(--muted);margin-top:12px}
+.back-row{margin-top:34px;padding-bottom:37px}
+@media(max-width:790px){.petal-hero{min-height:420px;grid-template-columns:1fr}.petal-hero .hero-media{width:100%;min-height:0}.petal-hero::after{background:linear-gradient(90deg,#17231b 2%,#17231bec 30%,#17231b65 83%)}.puzzles{gap:10px}.puzzle-art{height:155px}.puzzle-copy{padding:13px}.chapters{grid-template-columns:repeat(3,minmax(0,1fr))}}
+@media(max-width:520px){.petal-hero{align-items:end;min-height:545px}.petal-hero .hero-copy{padding:22px 18px 24px;align-self:end}.petal-hero .hero-media img{object-position:center 35%}.petal-hero::after{background:linear-gradient(0deg,#17231b 13%,#17231bf0 35%,#17231b1c 78%)}.petal-hero h1{font-size:clamp(2.95rem,12vw,4.1rem);margin-block:10px 15px}.petal-section{padding-top:33px}.puzzles,.garden-focus{grid-template-columns:1fr}.puzzle-art{height:205px}.chapters{grid-template-columns:repeat(2,minmax(0,1fr))}.garden-detail{padding:19px}.garden-image{height:auto}}
+.chapter{padding:0;gap:0;overflow:hidden}
+.chapter img{width:100%;height:clamp(62px,7.8vw,104px);object-fit:cover}
+.chapter-copy{padding:8px 10px 10px}
+.chapter-copy span,.chapter-copy strong{display:block}
+.chapter-copy strong{margin-top:3px}
