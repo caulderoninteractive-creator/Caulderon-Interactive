@@ -8,10 +8,10 @@
   if(!choice)return;
   if(choice!==selected){
    player.pause();player.removeAttribute('src');player.querySelectorAll('source').forEach(x=>x.remove());
-   player.poster=choice.dataset.poster;player.src=choice.getAttribute('href');player.preload='none';player.load();
+   player.poster=choice.dataset.poster;player.src=choice.getAttribute('href');player.preload='none';/* The source change resets playback; preload=none remains in effect. */
    player.setAttribute('aria-label',`${choice.dataset.title} — ${choice.dataset.type}`);
-   document.querySelector('[data-player]').classList.toggle('is-portrait',choice.dataset.reel==='dillistep');
-   title.textContent=choice.dataset.title;type.textContent=choice.dataset.type;duration.textContent=choice.dataset.duration;note.textContent=choice.dataset.note;summary.textContent=choice.dataset.summary;app.href=choice.dataset.appHref;direct.href=choice.href;
+   document.querySelector('[data-player]').classList.toggle('is-portrait',choice.dataset.portrait==='true');
+   title.textContent=choice.dataset.title;type.textContent=choice.dataset.type;duration.textContent=choice.dataset.duration;note.textContent=choice.dataset.note;summary.textContent=choice.dataset.summary;app.href=choice.dataset.appHref;direct.href=choice.href;const fallback=player.querySelector('a');if(fallback)fallback.href=choice.href;
    choices.forEach(x=>x.setAttribute('aria-current',String(x===choice)));selected=choice;
   }
   status.textContent=`Selected: ${choice.dataset.title}.`;
@@ -23,10 +23,11 @@
   try{history.replaceState(null,'','?app='+choice.dataset.reel);}catch(_){}
   if(window.matchMedia('(max-width:790px)').matches)player.scrollIntoView({block:'center',behavior:'auto'});
  }));
- const requested=new URLSearchParams(location.search).get('app')||location.hash.slice(1);
+ let requested=new URLSearchParams(location.search).get('app')||location.hash.slice(1);
+ if(requested==='eltru')requested='eltru-firefly-post';
  const initial=choices.find(x=>x.dataset.reel===requested)||choices[0];
  // Selection changes the poster and source only. No autoplay on navigation/deep link.
  select(initial,false);
- window.addEventListener('hashchange',()=>{const choice=choices.find(x=>`#${x.dataset.reel}`===location.hash);if(choice)select(choice,false);});
+ window.addEventListener('hashchange',()=>{const choice=choices.find(x=>`#${x.dataset.reel}`===(location.hash==='#eltru'?'#eltru-firefly-post':location.hash));if(choice)select(choice,false);});
  player.addEventListener('error',()=>{status.textContent='Video could not load. Use the Open MP4 link.';});
 })();
