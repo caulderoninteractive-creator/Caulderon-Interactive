@@ -1,0 +1,43 @@
+/* Publication finish: legible navigational landmarks and share controls. */
+:root{--pub-ink:#f4efe2;--pub-muted:#c7d5ca;--pub-line:#506960;--pub-bg:#122127}
+.publication-crumbs{display:block;margin:0;padding:14px 0 8px;color:var(--pub-muted);font-size:.8rem;line-height:1.5}
+.publication-crumbs ol{margin:0;padding:0;display:flex;flex-wrap:wrap;align-items:center;gap:5px 9px;list-style:none}
+.publication-crumbs li+li::before{content:' / ';color:#9aaa9f;margin-right:9px}
+.publication-crumbs a{text-decoration:underline;text-underline-offset:3px;color:#d9e7d9}
+.publication-crumbs [aria-current]{color:var(--pub-ink);font-weight:600}
+.publication-share{margin:32px 0 48px;padding:clamp(20px,3.4vw,38px);display:grid;grid-template-columns:minmax(0,1.2fr) minmax(0,1fr);align-items:center;gap:24px;background:radial-gradient(ellipse at 100% 0%,color-mix(in srgb,var(--accent,#d9e8b4) 9%,#122127),#122127 72%);border:1px solid var(--pub-line);border-radius:14px;color:var(--pub-ink)}
+.share-kicker{font-size:.71rem;letter-spacing:.12em;color:var(--accent,#dce9b3);font-weight:700}
+.publication-share h2,.brand-signature h2{font:400 clamp(1.65rem,3.4vw,2.65rem)/1.13 Georgia,'Times New Roman',serif;letter-spacing:-.035em;color:var(--pub-ink);margin:9px 0}
+.publication-share p,.brand-signature p{font-size:.94rem;color:var(--pub-muted);margin:0;max-width:55ch}
+.share-actions{display:flex;align-items:center;justify-content:flex-end;gap:10px;flex-wrap:wrap;min-width:0}
+.share-actions .btn{min-height:44px;text-align:center;justify-content:center}
+.share-fallback{flex:1 0 100%;max-width:100%;font-size:.83rem;color:var(--pub-muted);text-align:right}
+.share-fallback summary{cursor:pointer;display:inline-block;padding:8px 0;text-decoration:underline;text-underline-offset:3px;min-height:36px;color:#e3ebde}
+.share-fallback[open] summary{margin-bottom:6px}
+.share-fallback label{display:block;text-align:left}
+.share-fallback input{box-sizing:border-box;display:block;width:100%;min-width:0;margin-top:6px;background:#0b1518;border:1px solid #6a8075;color:#eff3e6;border-radius:6px;font:inherit;padding:12px}
+.share-status:not(:empty){flex:1 0 100%;font-size:.85rem;color:#e0ebc9;text-align:right}
+.brand-signature{display:flex;gap:clamp(18px,4vw,48px);align-items:center;padding:clamp(22px,4vw,44px);border:1px solid var(--pub-line);border-radius:14px;margin:34px 0;background:linear-gradient(115deg,#15292b,#10191f);color:var(--pub-ink)}
+.brand-signature img{width:clamp(94px,16vw,160px);height:auto;flex:none}
+.signature-links{display:flex;gap:6px 24px;flex-wrap:wrap;margin-top:15px}
+.signature-links a{color:#e0edbe;font-size:.88rem;min-height:44px;display:inline-flex;align-items:center;text-decoration:underline;text-underline-offset:4px}
+/* A double ring stays visible on both light buttons and dark panels. */
+:where(a,button,input,summary,select,textarea,[tabindex]):focus-visible{outline:3px solid #f4eac4!important;outline-offset:3px!important;box-shadow:0 0 0 2px #0b1418!important}
+main:focus:not(:focus-visible){outline:none}
+.skip{z-index:1000;border-radius:5px;position:fixed}
+:where(a,button,input,summary){scroll-margin-block:100px 24px}
+/* Existing footer-only motion switch is too far away; add a visible, compact top control. */
+.publication-motion{display:flex;justify-content:flex-end;align-items:center;gap:10px;margin:10px 0 0;color:var(--pub-muted);font-size:.78rem}
+.publication-motion .motion-control{min-height:36px;padding:5px 12px;border:1px solid #64796b;background:#142326;color:#e6eddf;border-radius:6px;cursor:pointer}
+.publication-motion .motion-control:disabled{cursor:default;opacity:.86}
+@media(max-width:720px){.publication-share{grid-template-columns:1fr;margin:24px 0 30px;gap:18px}.share-actions{justify-content:flex-start}.share-fallback,.share-status:not(:empty){text-align:left}.publication-crumbs{padding-top:10px}.brand-signature{align-items:flex-start;gap:17px}.brand-signature h2{font-size:1.6rem}.brand-signature img{width:80px}.publication-motion{justify-content:flex-start}}
+@media(max-width:430px){.brand-signature{display:grid;grid-template-columns:1fr}.share-actions .btn{flex:1 1 125px}.signature-links{gap:0}.publication-motion .motion-control{min-height:44px}}
+@media (pointer:coarse){.publication-crumbs a,.share-fallback summary{display:inline-flex;align-items:center;min-height:40px}.main-nav a{min-height:40px;display:inline-flex;align-items:center}}
+@media(prefers-reduced-motion:reduce){*,*::before,*::after{scroll-behavior:auto!important;animation-duration:.001s!important;transition-duration:.001s!important}}
+.walkthrough-text{padding:18px 24px;border:1px solid var(--pub-line);border-radius:10px;background:#142326;color:var(--pub-muted);margin:18px 0 30px;line-height:1.6}.walkthrough-text summary{font-weight:700;color:#e2eee2;cursor:pointer;min-height:36px}.walkthrough-text[open] summary{margin-bottom:14px}.walkthrough-text ol{padding-left:23px;margin:12px 0}.walkthrough-text li{padding:5px 0}.walkthrough-text strong{color:#f4efe2}
+.publication-topline{display:flex;align-items:center;justify-content:space-between;gap:12px;flex-wrap:wrap;padding:4px 0}
+.publication-topline .publication-crumbs{flex:1 1 240px;padding:8px 0}
+.publication-topline .publication-motion{margin:0;flex:none}
+.publication-motion-ident{justify-content:flex-start;margin:10px 0 0}
+.publication-motion-ident .motion-control{min-height:36px;font-size:.76rem}
+@media(max-width:560px){.publication-topline{gap:2px 12px}.publication-topline .publication-motion{margin-bottom:4px}.publication-motion-ident .motion-control{min-height:40px}}
