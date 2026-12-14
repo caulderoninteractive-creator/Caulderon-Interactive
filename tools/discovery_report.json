@@ -1,42 +1,6 @@
 {
-  "checked_at": "2026-12-12T22:27:00.297748+05:30",
+  "checked_at": "2026-12-13T21:32:23.374123+05:30",
   "leads": [
-    {
-      "source": "Bihar PSC",
-      "url": "https://bpsc.bihar.gov.in/advertisement/"
-    },
-    {
-      "source": "Bihar PSC",
-      "url": "https://bpsc.bihar.gov.in/hi/advertisement-2/"
-    },
-    {
-      "source": "Bihar PSC",
-      "url": "https://bpsc.bihar.gov.in/wp-content/uploads/2025/04/NB-2024-04-29-01.pdf"
-    },
-    {
-      "source": "Bihar PSC",
-      "url": "https://bpsc.bihar.gov.in/wp-content/uploads/BPSC_content/Notices/DV-Program-Integrated-71st-CCE_BPSC-20261118-vwk9rz.pdf"
-    },
-    {
-      "source": "Bihar PSC",
-      "url": "https://bpsc.bihar.gov.in/wp-content/uploads/BPSC_content/Notices/Important-Notice-272026-Exploration-Excavation-Officer-Art-Culture-Dept_BPSC-20261207-k1n7fl.pdf"
-    },
-    {
-      "source": "Bihar PSC",
-      "url": "https://bpsc.bihar.gov.in/wp-content/uploads/BPSC_content/Notices/Important-Notice-Disability-Test-of-Disabled-VI-DD-OH-Candidates_BPSC-20261207-jb7oeg.pdf"
-    },
-    {
-      "source": "Bihar PSC",
-      "url": "https://bpsc.bihar.gov.in/wp-content/uploads/BPSC_content/Notices/Kaagaz_20260502_160639877178_BPSC-20260502-zjmn51.pdf"
-    },
-    {
-      "source": "Bihar PSC",
-      "url": "https://bpsc.bihar.gov.in/wp-content/uploads/BPSC_content/Notices/NB-2025-06-10-01.pdf"
-    },
-    {
-      "source": "Bihar PSC",
-      "url": "https://bpsc.bihar.gov.in/wp-content/uploads/BPSC_content/Notices/NB-2025-06-26-02_BPSC-20250626-vmnwcx.pdf"
-    },
     {
       "source": "DSSSB",
       "url": "https://dsssb.delhi.gov.in/dsssb-vacancies"
@@ -284,22 +248,6 @@
     {
       "source": "DSSSB",
       "url": "https://dsssb.delhi.gov.in/vacancies?page=2"
-    },
-    {
-      "source": "IBPS",
-      "url": "https://www.ibps.in/index.php/careers"
-    },
-    {
-      "source": "IBPS",
-      "url": "https://www.ibps.in/index.php/careers/"
-    },
-    {
-      "source": "IBPS",
-      "url": "https://www.ibps.in/index.php/recruitment"
-    },
-    {
-      "source": "IBPS",
-      "url": "https://www.ibps.in/index.php/recruitment/"
     },
     {
       "source": "ICMR",
@@ -789,6 +737,11 @@
       "error": "HTTP Error 403: Forbidden"
     },
     {
+      "source": "IBPS",
+      "page": "https://www.ibps.in/",
+      "error": "<urlopen error [Errno 104] Connection reset by peer>"
+    },
+    {
       "source": "DRDO",
       "page": "https://drdo.gov.in/drdo/en/offerings/vacancies",
       "error": "<urlopen error [Errno 111] Connection refused>"
@@ -822,6 +775,11 @@
       "source": "RRB Chandigarh",
       "page": "https://www.rrbcdg.gov.in/",
       "error": "<urlopen error timed out>"
+    },
+    {
+      "source": "Bihar PSC",
+      "page": "https://bpsc.bihar.gov.in/",
+      "error": "<urlopen error [Errno 104] Connection reset by peer>"
     }
   ]
 }
