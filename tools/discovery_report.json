@@ -1,5 +1,5 @@
 {
-  "checked_at": "2026-12-16T03:15:54.228261+05:30",
+  "checked_at": "2026-12-16T19:02:13.623078+05:30",
   "leads": [
     {
       "source": "Bihar PSC",
@@ -792,7 +792,7 @@
     {
       "source": "KVS",
       "page": "https://kvsangathan.nic.in/en/recruitment/",
-      "error": "source redirected off its official host"
+      "error": "HTTP Error 503: Service Temporarily Unavailable"
     },
     {
       "source": "ICMR",
