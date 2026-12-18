@@ -1,5 +1,5 @@
 {
-  "checked_at": "2026-12-17T14:02:24.100718+05:30",
+  "checked_at": "2026-12-18T13:50:53.507958+05:30",
   "leads": [
     {
       "source": "Bihar PSC",
@@ -327,10 +327,6 @@
     },
     {
       "source": "ICMR",
-      "url": "https://www.icmr.gov.in/icmrobject/uploads/Recruitment/1791381044_icmr-ninadvertisementscientist-bcd.pdf"
-    },
-    {
-      "source": "ICMR",
       "url": "https://www.icmr.gov.in/icmrobject/uploads/Recruitment/1791381461_eoimrhrus.pdf"
     },
     {
@@ -563,6 +559,10 @@
     },
     {
       "source": "ICMR",
+      "url": "https://www.icmr.gov.in/icmrobject/uploads/Recruitment/1797572486_revisedadvsrconsit1.pdf"
+    },
+    {
+      "source": "ICMR",
       "url": "https://www.icmr.gov.in/icmrobject/uploads/WhatsNew/1753860443_saransh20metabrochure.pdf"
     },
     {
@@ -612,6 +612,10 @@
     {
       "source": "India Post",
       "url": "https://www.indiapost.gov.in/vacancies/recruitments"
+    },
+    {
+      "source": "RBI",
+      "url": "https://opportunities.rbi.org.in/Scripts/Vacancies.aspx"
     },
     {
       "source": "TNPSC",
@@ -761,9 +765,14 @@
       "error": "HTTP Error 403: Forbidden"
     },
     {
+      "source": "SSC",
+      "page": "https://ssc.gov.in/",
+      "error": "<urlopen error timed out>"
+    },
+    {
       "source": "IBPS",
       "page": "https://www.ibps.in/",
-      "error": "<urlopen error timed out>"
+      "error": "<urlopen error [SSL: UNEXPECTED_MESSAGE] unexpected message (_ssl.c:1011)>"
     },
     {
       "source": "DRDO",
@@ -778,7 +787,7 @@
     {
       "source": "SBI",
       "page": "https://sbi.co.in/web/careers/current-openings",
-      "error": "source redirected off its official host"
+      "error": "HTTP Error 404: Not Found"
     },
     {
       "source": "ISRO",
