@@ -1,5 +1,5 @@
 {
-  "checked_at": "2026-12-20T13:45:11.310460+05:30",
+  "checked_at": "2026-12-21T14:29:26.088163+05:30",
   "leads": [
     {
       "source": "Bihar PSC",
@@ -284,22 +284,6 @@
     {
       "source": "DSSSB",
       "url": "https://dsssb.delhi.gov.in/vacancies?page=2"
-    },
-    {
-      "source": "IBPS",
-      "url": "https://www.ibps.in/index.php/careers"
-    },
-    {
-      "source": "IBPS",
-      "url": "https://www.ibps.in/index.php/careers/"
-    },
-    {
-      "source": "IBPS",
-      "url": "https://www.ibps.in/index.php/recruitment"
-    },
-    {
-      "source": "IBPS",
-      "url": "https://www.ibps.in/index.php/recruitment/"
     },
     {
       "source": "ICMR",
@@ -618,10 +602,6 @@
       "url": "https://www.indiapost.gov.in/vacancies/recruitments"
     },
     {
-      "source": "RBI",
-      "url": "https://opportunities.rbi.org.in/Scripts/Vacancies.aspx"
-    },
-    {
       "source": "UPPSC",
       "url": "https://uppsc.up.nic.in/CMS\\Recruitment\\EO.pdf"
     },
@@ -688,6 +668,11 @@
       "source": "SSC",
       "page": "https://ssc.gov.in/",
       "error": "<urlopen error timed out>"
+    },
+    {
+      "source": "IBPS",
+      "page": "https://www.ibps.in/",
+      "error": "<urlopen error [SSL: UNEXPECTED_MESSAGE] unexpected message (_ssl.c:1011)>"
     },
     {
       "source": "DRDO",
