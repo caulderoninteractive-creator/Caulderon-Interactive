@@ -1,5 +1,5 @@
 {
-  "checked_at": "2026-12-21T14:29:26.088163+05:30",
+  "checked_at": "2026-12-22T14:28:37.851951+05:30",
   "leads": [
     {
       "source": "Bihar PSC",
@@ -286,6 +286,22 @@
       "url": "https://dsssb.delhi.gov.in/vacancies?page=2"
     },
     {
+      "source": "IBPS",
+      "url": "https://www.ibps.in/index.php/careers"
+    },
+    {
+      "source": "IBPS",
+      "url": "https://www.ibps.in/index.php/careers/"
+    },
+    {
+      "source": "IBPS",
+      "url": "https://www.ibps.in/index.php/recruitment"
+    },
+    {
+      "source": "IBPS",
+      "url": "https://www.ibps.in/index.php/recruitment/"
+    },
+    {
       "source": "ICMR",
       "url": "https://www.icmr.gov.in/employment-opportunities"
     },
@@ -324,6 +340,10 @@
     {
       "source": "ICMR",
       "url": "https://www.icmr.gov.in/icmrobject/uploads/Documents/1729074329_instructionsforpdfdownloading.pdf"
+    },
+    {
+      "source": "ICMR",
+      "url": "https://www.icmr.gov.in/icmrobject/uploads/Documents/1797916418_icmrgigwcertificate.pdf"
     },
     {
       "source": "ICMR",
@@ -563,7 +583,7 @@
     },
     {
       "source": "ICMR",
-      "url": "https://www.icmr.gov.in/icmrobject/uploads/books/1796120766_icmrcompendium2026_final_digitalcopy.pdf "
+      "url": "https://www.icmr.gov.in/icmrobject/uploads/WhatsNew/1797854203_publicnoticeforinvitingsuggestionsonrctforasddated21dec2026.pdf"
     },
     {
       "source": "ICMR",
@@ -600,6 +620,10 @@
     {
       "source": "India Post",
       "url": "https://www.indiapost.gov.in/vacancies/recruitments"
+    },
+    {
+      "source": "RBI",
+      "url": "https://opportunities.rbi.org.in/Scripts/Vacancies.aspx"
     },
     {
       "source": "UPPSC",
@@ -670,11 +694,6 @@
       "error": "<urlopen error timed out>"
     },
     {
-      "source": "IBPS",
-      "page": "https://www.ibps.in/",
-      "error": "<urlopen error [SSL: UNEXPECTED_MESSAGE] unexpected message (_ssl.c:1011)>"
-    },
-    {
       "source": "DRDO",
       "page": "https://drdo.gov.in/drdo/en/offerings/vacancies",
       "error": "<urlopen error [Errno 111] Connection refused>"
@@ -687,7 +706,7 @@
     {
       "source": "SBI",
       "page": "https://sbi.co.in/web/careers/current-openings",
-      "error": "<urlopen error [Errno 101] Network is unreachable>"
+      "error": "HTTP Error 404: Not Found"
     },
     {
       "source": "ISRO",
@@ -698,11 +717,6 @@
       "source": "KVS",
       "page": "https://kvsangathan.nic.in/en/recruitment/",
       "error": "source redirected off its official host"
-    },
-    {
-      "source": "ICMR",
-      "page": "https://www.icmr.gov.in/icmrobject/uploads/books/1796120766_icmrcompendium2026_final_digitalcopy.pdf ",
-      "error": "page exceeds size limit"
     },
     {
       "source": "RRB Chandigarh",
