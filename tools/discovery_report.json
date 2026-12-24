@@ -1,5 +1,5 @@
 {
-  "checked_at": "2026-12-23T14:21:00.621732+05:30",
+  "checked_at": "2026-12-24T14:25:06.336597+05:30",
   "leads": [
     {
       "source": "Bihar PSC",
@@ -290,6 +290,30 @@
       "url": "https://dsssb.delhi.gov.in/vacancies?page=2"
     },
     {
+      "source": "IBPS",
+      "url": "https://www.ibps.in/index.php/careers"
+    },
+    {
+      "source": "IBPS",
+      "url": "https://www.ibps.in/index.php/careers/"
+    },
+    {
+      "source": "IBPS",
+      "url": "https://www.ibps.in/index.php/recruitment"
+    },
+    {
+      "source": "IBPS",
+      "url": "https://www.ibps.in/index.php/recruitment/"
+    },
+    {
+      "source": "IBPS",
+      "url": "https://www.ibps.in/wp-content/uploads/Annexure_Corrigendum_23.12.2026.pdf"
+    },
+    {
+      "source": "IBPS",
+      "url": "https://www.ibps.in/wp-content/uploads/Corrigendum-CRP-CSA_XVI_23.12.2026.pdf"
+    },
+    {
       "source": "ICMR",
       "url": "https://www.icmr.gov.in/employment-opportunities"
     },
@@ -575,6 +599,18 @@
     },
     {
       "source": "ICMR",
+      "url": "https://www.icmr.gov.in/icmrobject/uploads/Recruitment/1798087745_advt07english.PDF"
+    },
+    {
+      "source": "ICMR",
+      "url": "https://www.icmr.gov.in/icmrobject/uploads/Recruitment/1798087745_advt07hindi.PDF"
+    },
+    {
+      "source": "ICMR",
+      "url": "https://www.icmr.gov.in/icmrobject/uploads/Recruitment/1798100865_formypandconsultant.pdf"
+    },
+    {
+      "source": "ICMR",
       "url": "https://www.icmr.gov.in/icmrobject/uploads/WhatsNew/1753860443_saransh20metabrochure.pdf"
     },
     {
@@ -624,10 +660,6 @@
     {
       "source": "India Post",
       "url": "https://www.indiapost.gov.in/vacancies/recruitments"
-    },
-    {
-      "source": "RBI",
-      "url": "https://opportunities.rbi.org.in/Scripts/Vacancies.aspx"
     },
     {
       "source": "UPPSC",
@@ -698,11 +730,6 @@
       "error": "<urlopen error timed out>"
     },
     {
-      "source": "IBPS",
-      "page": "https://www.ibps.in/",
-      "error": "<urlopen error [SSL: UNEXPECTED_MESSAGE] unexpected message (_ssl.c:1011)>"
-    },
-    {
       "source": "DRDO",
       "page": "https://drdo.gov.in/drdo/en/offerings/vacancies",
       "error": "<urlopen error [Errno 111] Connection refused>"
@@ -711,11 +738,6 @@
       "source": "WAPCOS",
       "page": "https://www.wapcos.co.in/careers",
       "error": "HTTP Error 404: Not Found"
-    },
-    {
-      "source": "India Post",
-      "page": "https://www.indiapost.gov.in/documents/recruitmentrules",
-      "error": "<urlopen error _ssl.c:994: The handshake operation timed out>"
     },
     {
       "source": "SBI",
