@@ -1,5 +1,5 @@
 {
-  "checked_at": "2026-12-24T14:25:06.336597+05:30",
+  "checked_at": "2026-12-25T14:34:07.282658+05:30",
   "leads": [
     {
       "source": "Bihar PSC",
@@ -307,10 +307,6 @@
     },
     {
       "source": "IBPS",
-      "url": "https://www.ibps.in/wp-content/uploads/Annexure_Corrigendum_23.12.2026.pdf"
-    },
-    {
-      "source": "IBPS",
       "url": "https://www.ibps.in/wp-content/uploads/Corrigendum-CRP-CSA_XVI_23.12.2026.pdf"
     },
     {
@@ -611,6 +607,10 @@
     },
     {
       "source": "ICMR",
+      "url": "https://www.icmr.gov.in/icmrobject/uploads/Recruitment/1798115618_docscanner24dec20264-20pm.pdf"
+    },
+    {
+      "source": "ICMR",
       "url": "https://www.icmr.gov.in/icmrobject/uploads/WhatsNew/1753860443_saransh20metabrochure.pdf"
     },
     {
@@ -630,36 +630,8 @@
       "url": "https://www.icmr.gov.in/reset_search/employment-opportunities"
     },
     {
-      "source": "India Post",
-      "url": "https://www.indiapost.gov.in/documents/CABE_Accessibility_Conformance_Certificate.pdf"
-    },
-    {
-      "source": "India Post",
-      "url": "https://www.indiapost.gov.in/documents/Indiapost%20Website%20Security%20Certificate.pdf"
-    },
-    {
-      "source": "India Post",
-      "url": "https://www.indiapost.gov.in/documents/ordersandnotices"
-    },
-    {
-      "source": "India Post",
-      "url": "https://www.indiapost.gov.in/documents/recruitmentrules"
-    },
-    {
-      "source": "India Post",
-      "url": "https://www.indiapost.gov.in/vacancies"
-    },
-    {
-      "source": "India Post",
-      "url": "https://www.indiapost.gov.in/vacancies/franchise"
-    },
-    {
-      "source": "India Post",
-      "url": "https://www.indiapost.gov.in/vacancies/online-gds"
-    },
-    {
-      "source": "India Post",
-      "url": "https://www.indiapost.gov.in/vacancies/recruitments"
+      "source": "RBI",
+      "url": "https://opportunities.rbi.org.in/Scripts/Vacancies.aspx"
     },
     {
       "source": "UPPSC",
@@ -730,6 +702,16 @@
       "error": "<urlopen error timed out>"
     },
     {
+      "source": "IBPS",
+      "page": "https://www.ibps.in/index.php/careers/",
+      "error": "<urlopen error [SSL: UNEXPECTED_MESSAGE] unexpected message (_ssl.c:1011)>"
+    },
+    {
+      "source": "IBPS",
+      "page": "https://www.ibps.in/index.php/recruitment",
+      "error": "<urlopen error [SSL: UNEXPECTED_MESSAGE] unexpected message (_ssl.c:1011)>"
+    },
+    {
       "source": "DRDO",
       "page": "https://drdo.gov.in/drdo/en/offerings/vacancies",
       "error": "<urlopen error [Errno 111] Connection refused>"
@@ -738,6 +720,11 @@
       "source": "WAPCOS",
       "page": "https://www.wapcos.co.in/careers",
       "error": "HTTP Error 404: Not Found"
+    },
+    {
+      "source": "India Post",
+      "page": "https://www.indiapost.gov.in/vacancies",
+      "error": "The read operation timed out"
     },
     {
       "source": "SBI",
