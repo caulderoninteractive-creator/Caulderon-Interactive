@@ -1,5 +1,5 @@
 {
-  "checked_at": "2026-12-26T14:12:42.248161+05:30",
+  "checked_at": "2026-12-27T14:23:09.572465+05:30",
   "leads": [
     {
       "source": "Bihar PSC",
@@ -736,6 +736,11 @@
       "source": "SSC",
       "page": "https://ssc.gov.in/",
       "error": "<urlopen error timed out>"
+    },
+    {
+      "source": "IBPS",
+      "page": "https://www.ibps.in/index.php/recruitment",
+      "error": "<urlopen error [SSL: UNEXPECTED_MESSAGE] unexpected message (_ssl.c:1011)>"
     },
     {
       "source": "DRDO",
