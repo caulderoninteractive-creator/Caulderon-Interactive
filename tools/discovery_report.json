@@ -1,5 +1,5 @@
 {
-  "checked_at": "2026-12-27T14:23:09.572465+05:30",
+  "checked_at": "2026-12-28T15:22:49.989472+05:30",
   "leads": [
     {
       "source": "Bihar PSC",
@@ -751,6 +751,16 @@
       "source": "WAPCOS",
       "page": "https://www.wapcos.co.in/careers",
       "error": "HTTP Error 404: Not Found"
+    },
+    {
+      "source": "India Post",
+      "page": "https://www.indiapost.gov.in/documents/recruitmentrules",
+      "error": "<urlopen error _ssl.c:994: The handshake operation timed out>"
+    },
+    {
+      "source": "India Post",
+      "page": "https://www.indiapost.gov.in/vacancies/recruitments",
+      "error": "<urlopen error _ssl.c:994: The handshake operation timed out>"
     },
     {
       "source": "SBI",
