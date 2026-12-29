@@ -1,5 +1,5 @@
 {
-  "checked_at": "2026-12-28T15:22:49.989472+05:30",
+  "checked_at": "2026-12-29T15:11:00.887503+05:30",
   "leads": [
     {
       "source": "Bihar PSC",
@@ -371,14 +371,6 @@
     },
     {
       "source": "ICMR",
-      "url": "https://www.icmr.gov.in/icmrobject/uploads/Recruitment/1791978215_blankapplicationformofconsultanttechnical-nonmedical.docx"
-    },
-    {
-      "source": "ICMR",
-      "url": "https://www.icmr.gov.in/icmrobject/uploads/Recruitment/1791978216_notification14-10-2026.PDF"
-    },
-    {
-      "source": "ICMR",
       "url": "https://www.icmr.gov.in/icmrobject/uploads/Recruitment/1792255228_advertisementforconsultantpositions.pdf"
     },
     {
@@ -615,6 +607,18 @@
     },
     {
       "source": "ICMR",
+      "url": "https://www.icmr.gov.in/icmrobject/uploads/Recruitment/1798455165_advertisementprs_iiimedical-english.pdf"
+    },
+    {
+      "source": "ICMR",
+      "url": "https://www.icmr.gov.in/icmrobject/uploads/Recruitment/1798455165_advertisementprs_iiimedical-hindi.pdf"
+    },
+    {
+      "source": "ICMR",
+      "url": "https://www.icmr.gov.in/icmrobject/uploads/Recruitment/1798455178_icmr_bio-data_application_formenglishhindi.docx"
+    },
+    {
+      "source": "ICMR",
       "url": "https://www.icmr.gov.in/icmrobject/uploads/WhatsNew/1753860443_saransh20metabrochure.pdf"
     },
     {
@@ -632,38 +636,6 @@
     {
       "source": "ICMR",
       "url": "https://www.icmr.gov.in/reset_search/employment-opportunities"
-    },
-    {
-      "source": "India Post",
-      "url": "https://www.indiapost.gov.in/documents/CABE_Accessibility_Conformance_Certificate.pdf"
-    },
-    {
-      "source": "India Post",
-      "url": "https://www.indiapost.gov.in/documents/Indiapost%20Website%20Security%20Certificate.pdf"
-    },
-    {
-      "source": "India Post",
-      "url": "https://www.indiapost.gov.in/documents/ordersandnotices"
-    },
-    {
-      "source": "India Post",
-      "url": "https://www.indiapost.gov.in/documents/recruitmentrules"
-    },
-    {
-      "source": "India Post",
-      "url": "https://www.indiapost.gov.in/vacancies"
-    },
-    {
-      "source": "India Post",
-      "url": "https://www.indiapost.gov.in/vacancies/franchise"
-    },
-    {
-      "source": "India Post",
-      "url": "https://www.indiapost.gov.in/vacancies/online-gds"
-    },
-    {
-      "source": "India Post",
-      "url": "https://www.indiapost.gov.in/vacancies/recruitments"
     },
     {
       "source": "RBI",
@@ -738,11 +710,6 @@
       "error": "<urlopen error timed out>"
     },
     {
-      "source": "IBPS",
-      "page": "https://www.ibps.in/index.php/recruitment",
-      "error": "<urlopen error [SSL: UNEXPECTED_MESSAGE] unexpected message (_ssl.c:1011)>"
-    },
-    {
       "source": "DRDO",
       "page": "https://drdo.gov.in/drdo/en/offerings/vacancies",
       "error": "<urlopen error [Errno 111] Connection refused>"
@@ -754,12 +721,7 @@
     },
     {
       "source": "India Post",
-      "page": "https://www.indiapost.gov.in/documents/recruitmentrules",
-      "error": "<urlopen error _ssl.c:994: The handshake operation timed out>"
-    },
-    {
-      "source": "India Post",
-      "page": "https://www.indiapost.gov.in/vacancies/recruitments",
+      "page": "https://www.indiapost.gov.in/vacancies",
       "error": "<urlopen error _ssl.c:994: The handshake operation timed out>"
     },
     {
