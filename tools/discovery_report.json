@@ -1,5 +1,5 @@
 {
-  "checked_at": "2026-12-30T14:54:08.593388+05:30",
+  "checked_at": "2026-12-31T14:59:58.445186+05:30",
   "leads": [
     {
       "source": "Bihar PSC",
@@ -183,11 +183,11 @@
     },
     {
       "source": "DSSSB",
-      "url": "https://dsssb.delhi.gov.in/sites/default/files/DSSSB/circulars-orders/final_advt-03-2026.pdf"
+      "url": "https://dsssb.delhi.gov.in/sites/default/files/DSSSB/circulars-orders/final_advertisement_07-2026.pdf"
     },
     {
       "source": "DSSSB",
-      "url": "https://dsssb.delhi.gov.in/sites/default/files/DSSSB/circulars-orders/final_advt_01-2026.pdf"
+      "url": "https://dsssb.delhi.gov.in/sites/default/files/DSSSB/circulars-orders/final_advt-03-2026.pdf"
     },
     {
       "source": "DSSSB",
@@ -311,11 +311,7 @@
     },
     {
       "source": "IBPS",
-      "url": "https://www.ibps.in/wp-content/uploads/Annexure_Corrigendum_23.12.2026.pdf"
-    },
-    {
-      "source": "IBPS",
-      "url": "https://www.ibps.in/wp-content/uploads/Corrigendum-CRP-CSA_XVI_23.12.2026.pdf"
+      "url": "https://www.ibps.in/wp-content/uploads/Detailed-Notification_CRP-PO-XVI_Final_V1_30.06.2026.pdf"
     },
     {
       "source": "ICMR",
@@ -631,10 +627,6 @@
     },
     {
       "source": "ICMR",
-      "url": "https://www.icmr.gov.in/icmrobject/uploads/WhatsNew/1797480400_sts2024officememoramdum.pdf"
-    },
-    {
-      "source": "ICMR",
       "url": "https://www.icmr.gov.in/icmrobject/uploads/WhatsNew/1797854203_publicnoticeforinvitingsuggestionsonrctforasddated21dec2026.pdf"
     },
     {
@@ -744,6 +736,16 @@
       "source": "SSC",
       "page": "https://ssc.gov.in/",
       "error": "<urlopen error timed out>"
+    },
+    {
+      "source": "IBPS",
+      "page": "https://www.ibps.in/index.php/careers/",
+      "error": "<urlopen error [SSL: UNEXPECTED_MESSAGE] unexpected message (_ssl.c:1011)>"
+    },
+    {
+      "source": "IBPS",
+      "page": "https://www.ibps.in/index.php/recruitment",
+      "error": "<urlopen error [SSL: UNEXPECTED_MESSAGE] unexpected message (_ssl.c:1011)>"
     },
     {
       "source": "DRDO",
